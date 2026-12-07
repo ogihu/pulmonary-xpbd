@@ -1,0 +1,16 @@
+__pycache__/
+.venv*/
+Library/
+Temp/
+Logs/
+UserSettings/
+Build/
+outputs/
+.env*
+*.npz
+*.npy
+*.vtk
+*.vtu
+*.hwp
+*.hwpx
+*.mp4
